@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,695 · **Forks**: 1,781 · **Open issues**: 2,743 · **Contributors**: 373
+- **Stars**: 7,696 · **Forks**: 1,781 · **Open issues**: 2,743 · **Contributors**: 373
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 6 | 0 | 4 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 12 | 0 | 5 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 22 | 0 | 5 | 0 |
-| last180d | 2026-06-02 | 1 | 10 | 35 | 1 | 6 | 14 |
-| 360d | 2025-12-04 | 3 | 45 | 40 | 9 | 8 | 46 |
-| last720d | 2024-12-09 | 10 | 122 | 41 | 48 | 10 | 127 |
+| 30d | 2026-10-31 | 0 | 0 | 6 | 0 | 4 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 12 | 0 | 5 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 22 | 0 | 5 | 0 |
+| last180d | 2026-06-03 | 1 | 10 | 35 | 1 | 6 | 14 |
+| 360d | 2025-12-05 | 3 | 45 | 40 | 9 | 8 | 45 |
+| last720d | 2024-12-10 | 10 | 122 | 41 | 48 | 10 | 127 |
 
 ## Release assets
 
@@ -84,6 +84,18 @@ Lowest-scoring checks:
 | [operator-sdk_linux_ppc64le](https://github.com/operator-framework/operator-sdk/releases/download/v1.42.3/operator-sdk_linux_ppc64le) | 110.6 MiB | `other` |
 | [operator-sdk_linux_s390x](https://github.com/operator-framework/operator-sdk/releases/download/v1.42.3/operator-sdk_linux_s390x) | 114.9 MiB | `other` |
 
+## Distribution status
+
+Reported by **59** distros on [repology.org](https://repology.org/project/operator-sdk). **4** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.42.0` | ⚠️ outdated |
+| Homebrew | `1.42.3` | ✅ latest |
+| Nix unstable | `1.42.3` | ✅ latest |
+| Void | `0.18.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.42.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for operator-sdk lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `operator-sdk` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +105,4 @@ Install metadata for operator-sdk lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:45:08Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:28:32Z._
