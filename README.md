@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,698 · **Forks**: 1,787 · **Open issues**: 2,743 · **Contributors**: 372
+- **Stars**: 7,698 · **Forks**: 1,790 · **Open issues**: 2,745 · **Contributors**: 372
 
 ## Totals (cumulative)
 
-- **Releases**: 126 · **Merged PRs**: 3378 · **Open PRs**: 44 · **Closed issues**: 2695 · **Open issues**: 48 · **Commits**: 3417
+- **Releases**: 126 · **Merged PRs**: 3378 · **Open PRs**: 45 · **Closed issues**: 2695 · **Open issues**: 50 · **Commits**: 3417
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 3 | 0 | 2 | 1 |
-| last60d | 2026-10-16 | 0 | 1 | 11 | 0 | 4 | 1 |
-| 90d | 2026-09-16 | 0 | 1 | 23 | 0 | 5 | 1 |
-| last180d | 2026-06-18 | 1 | 11 | 37 | 1 | 6 | 15 |
-| 360d | 2025-12-20 | 3 | 46 | 42 | 9 | 8 | 46 |
-| last720d | 2024-12-25 | 10 | 120 | 43 | 45 | 10 | 126 |
+| 30d | 2026-11-16 | 0 | 1 | 4 | 0 | 4 | 1 |
+| last60d | 2026-10-17 | 0 | 1 | 12 | 0 | 6 | 1 |
+| 90d | 2026-09-17 | 0 | 1 | 19 | 0 | 7 | 1 |
+| last180d | 2026-06-19 | 1 | 10 | 37 | 1 | 8 | 15 |
+| 360d | 2025-12-21 | 3 | 46 | 42 | 9 | 10 | 46 |
+| last720d | 2024-12-26 | 10 | 120 | 44 | 45 | 12 | 126 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for operator-sdk lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:08:30Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:45:36Z._
