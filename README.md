@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 126 · **Merged PRs**: 3378 · **Open PRs**: 48 · **Closed issues**: 2695 · **Open issues**: 50 · **Commits**: 3417
+- **Releases**: 126 · **Merged PRs**: 3378 · **Open PRs**: 49 · **Closed issues**: 2695 · **Open issues**: 50 · **Commits**: 3417
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 6 | 0 | 4 | 1 |
-| last60d | 2026-10-24 | 0 | 1 | 12 | 0 | 6 | 1 |
-| 90d | 2026-09-24 | 0 | 1 | 20 | 0 | 7 | 1 |
-| last180d | 2026-06-26 | 1 | 5 | 40 | 1 | 8 | 6 |
-| 360d | 2025-12-28 | 3 | 46 | 45 | 9 | 10 | 46 |
-| last720d | 2025-01-02 | 10 | 120 | 47 | 45 | 12 | 126 |
+| 30d | 2026-11-24 | 0 | 1 | 7 | 0 | 3 | 1 |
+| last60d | 2026-10-25 | 0 | 1 | 13 | 0 | 6 | 1 |
+| 90d | 2026-09-25 | 0 | 1 | 20 | 0 | 7 | 1 |
+| last180d | 2026-06-27 | 0 | 5 | 41 | 1 | 8 | 6 |
+| 360d | 2025-12-29 | 3 | 45 | 46 | 9 | 10 | 46 |
+| last720d | 2025-01-03 | 10 | 118 | 48 | 45 | 12 | 126 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for operator-sdk lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:15:50Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:19:49Z._
