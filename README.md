@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 7 | 0 | 2 | 1 |
-| last60d | 2026-10-28 | 0 | 1 | 13 | 0 | 6 | 1 |
-| 90d | 2026-09-28 | 0 | 1 | 20 | 0 | 7 | 1 |
-| last180d | 2026-06-30 | 0 | 5 | 41 | 0 | 8 | 6 |
-| 360d | 2026-01-01 | 3 | 44 | 46 | 9 | 10 | 46 |
-| last720d | 2025-01-06 | 10 | 117 | 48 | 45 | 12 | 123 |
+| 30d | 2026-11-28 | 0 | 1 | 7 | 0 | 2 | 0 |
+| last60d | 2026-10-29 | 0 | 1 | 13 | 0 | 6 | 1 |
+| 90d | 2026-09-29 | 0 | 1 | 19 | 0 | 7 | 1 |
+| last180d | 2026-07-01 | 0 | 4 | 41 | 0 | 8 | 3 |
+| 360d | 2026-01-02 | 3 | 44 | 46 | 8 | 10 | 46 |
+| last720d | 2025-01-07 | 10 | 117 | 48 | 45 | 12 | 122 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for operator-sdk lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:57:40Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:53:27Z._
