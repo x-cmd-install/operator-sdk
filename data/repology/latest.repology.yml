@@ -1,3 +1,93 @@
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.32.0
+  origversion: 1.32.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.31.0
+  origversion: 1.31.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.30.0
+  origversion: 1.30.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.29.0
+  origversion: 1.29.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.28.1
+  origversion: 1.28.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.28.0
+  origversion: 1.28.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.27.0
+  origversion: 1.27.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.26.0
+  origversion: 1.26.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.25.3
+  origversion: 1.25.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: operator-sdk
+  visiblename: operator-sdk
+  version: 1.33.0
+  origversion: 1.33.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: arch
   subrepo: extra
   srcname: operator-sdk
@@ -172,13 +262,25 @@
     - operator-sdk-zsh-completion
   visiblename: operator-sdk
   version: 1.42.3
-  origversion: 1.42.3-1.3
+  origversion: 1.42.3-1.4
   status: newest
   summary: CLI for installing the Operator Lifecycle Manager
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
+- repo: vaur
+  srcname: operator-sdk-git
+  binname: operator-sdk-git
+  visiblename: operator-sdk-git
+  version: r386.a719b04
+  origversion: r386.a719b04-1
+  status: rolling
+  summary: SDK for building Kubernetes applications. Provides high level APIs, useful abstractions, and project scaffolding.
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: operator-sdk
@@ -333,96 +435,6 @@
   visiblename: operator-sdk
   version: 1.34.1
   origversion: 1.34.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.33.0
-  origversion: 1.33.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.32.0
-  origversion: 1.32.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.31.0
-  origversion: 1.31.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.30.0
-  origversion: 1.30.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.29.0
-  origversion: 1.29.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.28.1
-  origversion: 1.28.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.28.0
-  origversion: 1.28.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.27.0
-  origversion: 1.27.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.26.0
-  origversion: 1.26.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: operator-sdk
-  visiblename: operator-sdk
-  version: 1.25.3
-  origversion: 1.25.3-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
