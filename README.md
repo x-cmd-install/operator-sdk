@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 7 | 0 | 2 | 0 |
-| last60d | 2026-10-29 | 0 | 1 | 13 | 0 | 6 | 1 |
-| 90d | 2026-09-29 | 0 | 1 | 19 | 0 | 7 | 1 |
-| last180d | 2026-07-01 | 0 | 4 | 41 | 0 | 8 | 3 |
-| 360d | 2026-01-02 | 3 | 44 | 46 | 8 | 10 | 46 |
-| last720d | 2025-01-07 | 10 | 117 | 48 | 45 | 12 | 122 |
+| 30d | 2026-11-29 | 0 | 1 | 7 | 0 | 2 | 0 |
+| last60d | 2026-10-30 | 0 | 1 | 13 | 0 | 6 | 1 |
+| 90d | 2026-09-30 | 0 | 1 | 19 | 0 | 7 | 1 |
+| last180d | 2026-07-02 | 0 | 4 | 41 | 0 | 8 | 3 |
+| 360d | 2026-01-03 | 3 | 44 | 46 | 8 | 10 | 46 |
+| last720d | 2025-01-08 | 10 | 115 | 48 | 45 | 12 | 122 |
 
 ## Release assets
 
@@ -84,6 +84,18 @@ Lowest-scoring checks:
 | [operator-sdk_linux_ppc64le](https://github.com/operator-framework/operator-sdk/releases/download/v1.42.3/operator-sdk_linux_ppc64le) | 110.6 MiB | `other` |
 | [operator-sdk_linux_s390x](https://github.com/operator-framework/operator-sdk/releases/download/v1.42.3/operator-sdk_linux_s390x) | 114.9 MiB | `other` |
 
+## Distribution status
+
+Reported by **60** distros on [repology.org](https://repology.org/project/operator-sdk). **5** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.42.0` | ⚠️ outdated |
+| Homebrew | `1.42.3` | ✅ latest |
+| Nix unstable | `1.42.3` | ✅ latest |
+| Void | `0.18.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.42.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for operator-sdk lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `operator-sdk` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +105,4 @@ Install metadata for operator-sdk lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:53:27Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:20:29Z._
